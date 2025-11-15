@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import { Mail, Image as ImageIcon } from "lucide-react";
 
 const heroImages = [
-  "/src/assets/hero1.jpg",
-  "/src/assets/hero2.jpg",
-  "/src/assets/hero3.jpg",
-  "/src/assets/hero4.jpg",
+  "/public/assets/dashboard/hero1.jpg",
+  "/public/assets/dashboard/hero2.jpg",
+  "/public/assets/dashboard/hero3.jpg",
+  "/public/assets/dashboard/hero4.jpg",
 ];
 
 export default function Home() {
@@ -51,7 +51,7 @@ export default function Home() {
         text="At Savi’s Boutique, we redefine luxury with exquisite craftsmanship and bespoke tailoring. Each outfit tells a story of grace, creativity, and individuality — designed to make you stand out with timeless beauty."
         buttonText="Learn More"
         buttonLink="/about"
-        img="/src/assets/about.jpg"
+        img="/public/assets/dashboard/about.jpg"
         reverse={false}
       />
 
@@ -61,7 +61,7 @@ export default function Home() {
         text="Discover a curated collection of boutique designs that blend timeless artistry with contemporary style. Explore our gallery to find stunning blouses, elegant dresses, and more."
         buttonText="View Gallery"
         buttonLink="/gallery"
-        img="/src/assets/explore.jpg"
+        img="/public/assets/dashboard/explore.jpg"
         reverse={true}
       />
 
@@ -71,7 +71,7 @@ export default function Home() {
         text="Have a question or want to place a custom order? We’d love to hear from you. Our team is always ready to help bring your vision to life."
         buttonText="Contact Us"
         buttonLink="/contact"
-        img="/src/assets/contact.jpg"
+        img="/public/assets/dashboard/contact.jpg"
         reverse={false}
       />
     </div>
